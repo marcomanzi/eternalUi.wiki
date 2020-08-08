@@ -10,5 +10,12 @@ Is a container of a bean class that will be the Bean that will store all the val
 
 ## Sample Login View
 We want to define a simple Web Login form:
+![LoginScreenshot](https://lh3.googleusercontent.com/ogpPnzbQRhhaWmUbwgrPH8S1U0gf-_E1_PWTGQoM98567f2DaCU4rmlxfabIdsT_0oMVToOsh4mOn-qrroPFfawCbkvvr1pXIhKnSwp9gtd5hiZAsWxNI1m13Fri1nASz64I_AqIogU=w2400)
 
-![LoginScreenshot](https://photos.app.goo.gl/6ccYHsDj8SjajQc1A)
+Using E-UI (EternalUI) framework this is a combination of a UI structure, that can be designed as:
+![Structure Design](https://lh3.googleusercontent.com/tmTD1zOh-SXmtVNnim4-BerjN1G8lchfqqiFsI7_TJ52CXMLpVgPV8cTX2vimfUXcJLCGglcWA2q_57HX9kkuVC9VdwLlZXpjIlDay5PCPTZXB_PR7lj5LQnV65nGH-C8ZwN-E06wXA=w2400)
+
+And then a function, that works on the Domain and use the Login informations.
+Working code will be: 
+
+<script src="https://gist.github.com/marcomanzi/f639a646bc245dfe105e5f39539dcbc7.js"></script>
