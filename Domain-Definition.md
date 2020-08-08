@@ -7,3 +7,8 @@ A page is the definition of the interface for your view. It is given to EternalU
 
 ### PageDomain
 Is a container of a bean class that will be the Bean that will store all the values written on the page from the client. 
+
+## Sample Login View
+We want to define a simple Web Login form:
+
+![LoginScreenshot](https://photos.app.goo.gl/6ccYHsDj8SjajQc1A)
