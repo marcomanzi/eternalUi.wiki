@@ -7,3 +7,5 @@ I have a wonderful wife and two children, I love nature and I would love to have
 Please if you think that my work can help you in any way. Donate something for my long nights developing this and other tools.
 
 Hope I made your life easier with EternalUI, I'm very found of this project and I hope that someone will start helping me once it will see the power behind my idea.
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](YOUR_EMAIL_CODE)
