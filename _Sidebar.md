@@ -3,4 +3,6 @@
   * #### [Sample Login View](https://github.com/marcomanzi/eternalUi/wiki/Sample-Login-View)
   * #### [About me](https://github.com/marcomanzi/eternalUi/wiki/About-Me)
 
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](marcomanzi83@gmail.com)
+
+
+  [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](marcomanzi83@gmail.com)
