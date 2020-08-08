@@ -17,5 +17,4 @@ Using E-UI (EternalUI) framework this is a combination of a UI structure, that c
 
 And then a function, that works on the Domain and use the Login informations.
 Working code will be: 
-
-[https://gist.github.com/marcomanzi/f639a646bc245dfe105e5f39539dcbc7](Login Example Code)
+[Login Example Code](https://gist.github.com/marcomanzi/f639a646bc245dfe105e5f39539dcbc7)
